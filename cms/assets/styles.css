@@ -1,0 +1,335 @@
+body {
+    background-color: #0f121f;
+    background-image: url(mojave.jpg);
+    background-repeat: no-repeat;
+    color: #fff;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+
+body *{
+    font-family: Merriweather Sans;
+}
+
+nav {
+    margin: 1% auto 0;
+    max-width: 80%;
+}
+
+.navbar-nav {
+    justify-self: end;
+    flex-direction: row;
+}
+
+.navbar-brand img {
+    width: 25%;
+}
+
+nav li {
+    margin-top: 24px;
+    margin-left: 12px;
+}
+
+/* Search bar */
+.active-cyan-4 input[type=text]:focus:not([readonly]) {
+    border: 1px solid #ff8a00;
+    box-shadow: 0 0 0 1px #ff8a00;
+    background: none;
+    color: #fff;
+}
+
+.active-cyan-3 input[type=text] {
+    border: 1px solid #ff8a00;
+    background: none;
+    color: #fff;
+    margin: 6% 0 0 12px;
+}
+
+.active-cyan-3 input[type=text]:hover {
+    box-shadow: 0 0 0 1.5px #ff8a00;
+}
+
+.not-found {
+    padding-top: 10%;
+}
+
+.try-again {
+    padding-bottom: 10%;
+}
+
+.resume-success-page-btn {
+    margin-left: 45%;
+    margin-bottom: 10%;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: normal;
+}
+
+a, a:visited, a:hover {
+    color: #fff;
+    text-decoration: none;
+}
+
+a.highlight {
+    border: 1px solid #ff8a00;
+    padding: 10px;
+    border-radius: 7px;
+    color: #ff8a00;
+    font-size: 0.9em;
+}
+
+a.highlight:hover {
+    background: #ff8a00;
+    color: #0f121f;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+    text-decoration: none;
+}
+
+.wrapper {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+div.wrapper h1, h3, h4, h5 {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.candidates {
+    margin-bottom: 5%;
+}
+
+.candidate {
+    padding: 10px;
+    border: 1px solid #ff8a00;
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 1%;
+}
+
+.candidate h2 {
+    font-size: 1.3em;
+    padding-top: 5px;
+}
+
+.candidate h2 a {
+    color: #ff8a00;
+}
+
+.candidate p {
+    font-size: 0.9em;
+}
+
+.candidate-detail .candidate {
+    margin-top: 2%;
+}
+
+.candidate-detail .candidate img {
+    max-width: 100%;
+}
+
+.candidate-detail .candidate h2 {
+    text-align: center;
+    margin: 20px auto;
+    font-size: 2em;
+}
+
+.candidate-detail .candidate p {
+    text-align: left;
+    padding: 10px;
+}
+
+.candidate-create p {
+    font-size: 0.9em;
+}
+
+.site-form {
+    margin-top: 30px;
+    border: 1px solid #ff8a00;
+    padding: 20px;
+}
+
+.site-form input, .site-form textarea {
+    display: block;
+    margin: 20px 0 0 0;
+    padding: 10px;
+}
+
+.helptext, .helptext ul {
+    margin: 0 auto 20px;
+    color: #bbb;
+    font-size: 0.9em;
+    display: block;
+}
+
+.errorlist-delete, .logout {
+    /* Logout button in navbar*/
+    border: 1px solid #ff5722;
+    padding: 8px;
+    border-radius: 7px;
+    color: #ff5722;
+    font-size: 0.9em;
+    background: none;
+    margin-left: 1%;
+    margin-top: -7px;
+}
+
+.del-candidate-btn {
+    padding: 10px;
+    margin-top: 1%;
+}
+
+.errorlist-delete:hover {
+    color: #0f121f;
+    background: #ff5722;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+}
+
+.site-form input[type="submit"] {
+    border: 1px solid #ff8a00;
+    padding: 10px;
+    border-radius: 7px;
+    color: #ff8a00;
+    background: none;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.site-form input[type="submit"]:hover {
+    background: #ff8a00;
+    color: #0f121f;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+}
+
+.site-form-update-candidate input[type="submit"]:hover {
+    background: #ff8a00;
+    color: #0f121f;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+}
+
+.site-form-update-candidate input[type="submit"] {
+    border: 1px solid #ff8a00;
+    padding: 10px;
+    border-radius: 7px;
+    color: #ff8a00;
+    background: none;
+    cursor: pointer;
+    margin: 1% 0 0 1%;
+}
+
+/* These forms encapsulate Delete buttons */
+.site-form.delete-form {
+    border: 1px solid #ff5722;
+}
+
+.delete-form input[type="submit"]:hover {
+    background: #ff5722;
+    color: #0f121f;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+}
+
+.delete-form p {
+    font-size: 1.2em;
+}
+
+/* Delete button on Candidate Delete form */
+.delete-form input[type="submit"] {
+    border: 1px solid #ff5722;
+    color:#ff5722;
+    background: none;
+    margin: 0px 0;
+    font-size: 0.9em;
+    padding: 8px;
+    border-radius: 7px;
+}
+
+/* Back button on Delete Confirmation page */
+.back-button {
+    border: 1px solid #ff8a00;
+    padding: 10px;
+    border-radius: 7px;
+    color: #ff8a00;
+    font-size: 0.9em;
+    background: none;
+}
+
+.back-button.update-candidate-btn {
+    margin-left: 1%;
+    margin-bottom: 1%;
+}
+
+.back-button:hover {
+    background: #ff8a00;
+    color: #0f121f;
+    transition: color .15s ease-in-out,
+                background-color .15s ease-in-out,
+                border-color .15s ease-in-out,
+                box-shadow .15s ease-in-out;
+    text-decoration: none;
+}
+
+.upper-footer {
+    padding: 20px;
+    background: #0e1111;
+}
+
+.footer-copyright {
+    background: black;
+    color: #ff8a00;
+}
+
+.footer-headings {
+    color: #ff8a00;
+    padding-bottom: 10px;
+    text-align: center;
+    margin: 2% 0 0;
+}
+
+/* Image in footer */
+.img-div {
+    padding: 0 0 0 5%;
+}
+
+.footer-img {
+    width: 100px;
+}
+
+::-webkit-input-placeholder { /* Edge */
+  color: #fff;
+}
+
+:-ms-input-placeholder { /* Internet Explorer */
+  color: #fff;
+}
+
+form .form-control::-webkit-input-placeholder {
+  color: #fff;
+}
+
+form .form-control::-moz-placeholder {
+  color: #fff;
+}
+form .form-control:-ms-input-placeholder {
+  color: #fff;
+}
+form .form-control:placeholder {
+  color: #fff;
+}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+{% if candidates %}
+<h1>Search Results</h1>
+<div class="candidates">
+    {% for candidate in candidates %}
+    <div class="candidate">
+        <h2>{{ candidate.name }}</h2>
+        <p>{{ candidate.email }}</p>
+        <p>{{ candidate.job_applied_to }}</p>
+        <a href="{% url 'candidates:candidate-detail-view' candId=candidate.id %}">
+            <button class="back-button">View Candidate</button>
+        </a>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<h1 class="not-found">Whoops! Your Search Returned Nothing</h1>
+<h3 class="try-again">Please Try Again</h3>
+{% endif %}
+
+{% endblock %}

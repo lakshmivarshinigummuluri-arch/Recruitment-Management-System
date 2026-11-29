@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="candidate-detail">
+    <div class="candidate">
+        <h3>Details Of {{ candidate.name }} </h3>
+        <p>Name: {{ candidate.name }}</p>
+        <p>Email: {{ candidate.email }}</p>
+        <p>Contact Number: {{ candidate.contact }}</p>
+        <p>Job Applied To: {{ candidate.job_applied_to }}</p>
+        <p>Candidate Added On: {{ candidate.date }}</p>
+        {% if candidate.resume %}
+        <a href="{% url 'candidates:resume-download-view' candId=candidate.id %}">
+            <button class="back-button update-candidate-btn">Download Resume</button>
+        </a>
+        {% else %}
+        <p>Currently no Resume added. Click on Update Candidate Button to add Resume.</p>
+        {% endif %}
+        <a href="{% url 'candidates:candidate-update-view' candId=candidate.id %}">
+            <button class="back-button update-candidate-btn">Update Candidate</button>
+        </a>
+        <a href="{% url 'candidates:candidate-delete-view' candId=candidate.id %}">
+            <button class="errorlist-delete del-candidate-btn">Delete Candidate</button>
+        </a>
+    </div>
+</div>
+
+{% endblock %}
